@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             x:Class="Inventory.Mobile.MainPage"
+             Title="Login">
+  <StackLayout Padding="20" Spacing="15">
+    <Entry x:Name="Username" Placeholder="Usuario" />
+    <Entry x:Name="Password" Placeholder="Contraseña" IsPassword="True" />
+    <Button Text="Iniciar sesión" Clicked="OnLoginClicked" />
+  </StackLayout>
+</ContentPage>

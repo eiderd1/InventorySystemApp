@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             x:Class="Inventory.Mobile.Pages.WarehousesPage"
+             Title="Bodegas">
+  <StackLayout>
+    <CollectionView x:Name="ListWarehouses">
+      <CollectionView.ItemTemplate>
+        <DataTemplate>
+          <Frame Margin="5" Padding="10">
+            <Label Text="{Binding Name}" />
+          </Frame>
+        </DataTemplate>
+      </CollectionView.ItemTemplate>
+    </CollectionView>
+  </StackLayout>
+</ContentPage>
